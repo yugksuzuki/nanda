@@ -1,0 +1,267 @@
+<title>Zona Invisível, Cena 1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap">
+<style>
+/* Layout: folha de storyboard noturna. Faixa de cabeçalho tipo claquete, linha do tempo com o arco de luz, grade de quadros 9:16 com ficha técnica embaixo. */
+:root{
+  --bg:#0c0f12; --panel:#13181d; --line:#252c33; --fg:#ece7dd; --muted:#a3abb3;
+  --amber:#e9a24c; --teal:#46a9aa; --hot:#f7f4ec; --ink:#000;
+  --ok:#7fbf7a; --warn:#e9a24c; --todo:#8d959e;
+  --display:"Archivo Narrow","Arial Narrow",Arial,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  color-scheme:dark;
+}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:14px;line-height:1.5}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px;display:grid;gap:28px}
+header{display:grid;gap:10px}
+.slug{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,5vw,46px);line-height:1;letter-spacing:.01em;margin:0;text-wrap:balance}
+h1 span{color:var(--amber)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 20px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.facts b{color:var(--fg);font-weight:500}
+h2{font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:.02em;margin:0 0 10px;text-transform:uppercase}
+
+/* linha do tempo */
+.timeline{display:grid;gap:8px}
+.bar{display:flex;height:38px;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.seg{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;font-weight:500;border-right:1px solid var(--bg);min-width:0}
+.seg:last-child{border-right:0}
+.seg.amber{background:var(--amber);color:var(--ink)}
+.seg.flicker{background:repeating-linear-gradient(90deg,var(--amber) 0 6px,#2a2016 6px 12px);color:var(--fg)}
+.seg.flicker::before{content:"";}
+.seg.flicker{text-shadow:none}
+.seg.flicker{position:relative}
+.seg.flicker{font-weight:500}
+.seg.flicker{color:var(--ink);background-color:var(--amber)}
+.seg.flicker{background-image:repeating-linear-gradient(90deg,transparent 0 6px,rgba(0,0,0,.45) 6px 12px)}
+.seg.moon{background:var(--teal);color:var(--ink)}
+.seg.headlight{background:var(--hot);color:var(--ink)}
+.seg.black{background:var(--ink);color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+
+/* quadros */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.frame{aspect-ratio:9/16;max-width:100%;background:#000;border-bottom:1px solid var(--line)}
+.frame svg{display:block;width:100%;height:100%}
+.info{padding:12px 14px 14px;display:grid;gap:9px;min-width:0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.num{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.03em}
+.chip{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;padding:3px 7px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.chip.ok{color:var(--ok)} .chip.warn{color:var(--warn)} .chip.todo{color:var(--todo)} .chip.edit{color:var(--teal)}
+.action{margin:0;font-size:13.5px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:12.5px}
+dt{font-family:var(--mono);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;padding-top:1px}
+dd{margin:0;min-width:0}
+.motion{font-family:var(--mono);font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
+.motion b{color:var(--fg);font-weight:500}
+
+/* notas */
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.notes section{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.notes ul{margin:0;padding-left:18px;display:grid;gap:6px;max-width:65ch}
+.cost{font-family:var(--mono);font-size:13px}
+.cost b{font-size:22px;font-family:var(--display);color:var(--amber);font-weight:700}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="slug">Zona Invisível · Cena 1 · EXT. Rua deserta, noite</div>
+    <h1>Antônio foge de algo que <span>ninguém vê</span></h1>
+    <div class="facts">
+      <span>Formato <b>9:16</b></span>
+      <span>Planos <b>9</b></span>
+      <span>Duração <b id="total">35 s</b></span>
+      <span>Imagens <b>Nano Banana Pro (Flow)</b></span>
+      <span>Vídeo <b>Kling 3.0 pro, primeiro quadro</b></span>
+      <span>Som <b>ElevenLabs</b></span>
+    </div>
+  </header>
+
+  <section class="timeline" aria-label="Linha do tempo e arco de luz">
+    <h2>Arco de luz</h2>
+    <div class="bar" id="bar"></div>
+    <div class="legend">
+      <span><i style="background:var(--amber)"></i>Postes âmbar</span>
+      <span><i style="background:repeating-linear-gradient(90deg,var(--amber) 0 3px,#2a2016 3px 6px)"></i>Postes piscando</span>
+      <span><i style="background:var(--teal)"></i>Só a lua</span>
+      <span><i style="background:var(--hot)"></i>Farol do caminhão</span>
+      <span><i style="background:var(--ink);border:1px solid var(--line)"></i>Preto</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Quadros</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <div class="notes">
+    <section>
+      <h2>Continuidade</h2>
+      <ul>
+        <li>A ameaça está sempre atrás dele e nunca aparece. Ele olha por cima do ombro direito, para a esquerda do quadro, como no plano 2 aprovado.</li>
+        <li>Eixo de 180°: ele atravessa a avenida da esquerda para a direita, e o caminhão vem da direita do quadro.</li>
+        <li>Os óculos aparecem em todos os planos até cair. São o fio da cena.</li>
+        <li>A blusa branca é sempre o ponto mais claro dele no quadro.</li>
+        <li>Nada de letreiro, marca ou pessoas ao fundo.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Custo estimado no Higgsfield</h2>
+      <p class="cost"><b>≈ 100</b> créditos</p>
+      <p style="margin:0;color:var(--muted);max-width:65ch">São 8 clipes no Kling 3.0 pro a 12,5 créditos por 5 s, cortados na edição. O plano 7 é só preto com som e não gasta nada. As imagens saem de graça no Flow e o som vem do ElevenLabs. Saldo atual: 979 créditos.</p>
+    </section>
+  </div>
+</div>
+
+<script>
+const shots = [
+  {n:1, light:"amber", cam:"low", fig:{x:46,feet:150,h:96,pose:"run"}, status:["warn","Vídeo em teste"],
+   action:"Corre em direção à câmera pela faixa de pedra portuguesa, olha para trás e aperta os óculos no rosto.",
+   lens:"35mm", camera:"Baixa, na mão, dos joelhos para cima", luz:"Postes âmbar atrás dele, contorno no cabelo", som:"Passos rápidos no molhado, respiração ofegante", dur:5,
+   motion:"câmera recua junto com ele; ele acelera e vira a cabeça para trás."},
+  {n:2, light:"amber", cam:"eye", fig:{x:44,feet:162,h:120,pose:"bent"}, status:["ok","Aprovado"],
+   action:"Para, exausto, com as mãos nos joelhos. Ofegante, olha para trás.",
+   lens:"50mm", camera:"Altura dos olhos, close médio", luz:"Âmbar em cima, azul das vitrines nas sombras", som:"Respiração pesada, zumbido dos postes", dur:4,
+   motion:"o peito sobe e desce; ele vira a cabeça devagar para trás."},
+  {n:3, light:"flicker", cam:"eye", fig:{x:45,feet:112,h:26,pose:"stand"}, status:["todo","A gerar"],
+   action:"Os postes piscam, falham e apagam um a um, do fundo para perto.",
+   lens:"35mm", camera:"Parada, plano aberto da rua", luz:"Âmbar que pisca e morre, sobra a lua", som:"Estalos elétricos, zumbido que some, silêncio", dur:4,
+   motion:"postes apagam em sequência; ele fica pequeno no meio da rua."},
+  {n:4, light:"moon", cam:"low", fig:{x:52,feet:140,h:70,pose:"runside"}, status:["todo","A gerar"],
+   action:"Assustado, volta a correr e atravessa a avenida sem olhar para os lados.",
+   lens:"35mm", camera:"Baixa, lateral, acompanha o movimento", luz:"Só a lua, ele quase em silhueta", som:"Passos, respiração, cidade em silêncio", dur:5,
+   motion:"câmera acompanha da esquerda para a direita."},
+  {n:5, light:"moon", cam:"eye", fig:{x:40,feet:150,h:100,pose:"turn"}, truck:true, status:["todo","A gerar"],
+   action:"No meio da pista, para e olha para trás, aterrorizado. A buzina soa.",
+   lens:"50mm", camera:"Altura dos olhos", luz:"Lua azul e o farol crescendo pela direita", som:"Buzina grave do caminhão", dur:4,
+   motion:"luz branca invade o quadro pela direita."},
+  {n:6, light:"headlight", cam:"eye", fig:{pose:"face"}, status:["todo","A gerar"],
+   action:"Ele se vira. O farol ilumina o rosto em choque.",
+   lens:"85mm", camera:"Close do rosto (Caravaggio)", luz:"Farol branco que estoura até o branco total", som:"Buzina no máximo, freio", dur:3,
+   motion:"a luz cresce até estourar o quadro."},
+  {n:7, light:"black", fig:{pose:"none"}, status:["edit","Só edição"],
+   action:"Corte seco para preto. Ouvimos o impacto; não vemos o atropelamento.",
+   lens:"—", camera:"—", luz:"Preto", som:"Impacto, depois silêncio", dur:2,
+   motion:"sem vídeo: preto com som, montado na edição."},
+  {n:8, light:"moon", cam:"ground", glasses:"slide", fig:{pose:"none"}, status:["todo","A gerar"],
+   action:"Os óculos caem no asfalto, deslizam alguns centímetros e param.",
+   lens:"50mm", camera:"Rente ao chão", luz:"Lua e reflexo do farol no asfalto molhado", som:"Batida de plástico, deslizar, silêncio", dur:4,
+   motion:"óculos entram no quadro, deslizam e param."},
+  {n:9, light:"moon", cam:"ground", glasses:"close", fig:{pose:"none"}, status:["todo","A gerar"],
+   action:"Close nos óculos caídos no meio da rua.",
+   lens:"85mm macro", camera:"Rente ao chão, parada", luz:"Lua azul", som:"Silêncio, zumbido distante", dur:4,
+   motion:"quadro quase parado, garoa leve no reflexo."}
+];
+
+const C = {amber:"#e9a24c", teal:"#46a9aa", hot:"#f7f4ec", sweater:"#ece7dd", dark:"#07090b"};
+
+function svgFor(s, i){
+  const id = "g"+i;
+  const hz = s.cam==="low" ? 74 : s.cam==="ground" ? 112 : 62;
+  let o = `<svg viewBox="0 0 90 160" role="img" aria-label="Plano ${s.n}: ${s.action}" xmlns="http://www.w3.org/2000/svg"><defs>
+    <radialGradient id="${id}a"><stop offset="0" stop-color="${C.amber}" stop-opacity=".9"/><stop offset="1" stop-color="${C.amber}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="${id}t"><stop offset="0" stop-color="${C.teal}" stop-opacity=".55"/><stop offset="1" stop-color="${C.teal}" stop-opacity="0"/></radialGradient>
+    <linearGradient id="${id}h" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="${C.hot}"/><stop offset=".55" stop-color="${C.hot}" stop-opacity=".35"/><stop offset="1" stop-color="${C.hot}" stop-opacity="0"/></linearGradient>
+  </defs>`;
+  if (s.light==="black"){
+    return o+`<rect width="90" height="160" fill="#000"/><text x="45" y="84" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="5" fill="#8d959e" letter-spacing="1">PRETO · IMPACTO</text></svg>`;
+  }
+  const sky = s.light==="amber"||s.light==="flicker" ? "#17120d" : "#0a1417";
+  o += `<rect width="90" height="160" fill="${sky}"/>`;
+  if (s.light!=="headlight" || true){
+    // prédios e árvores
+    o += `<path d="M0 0H20V${hz+6}L0 ${hz+30}Z" fill="#0f1418"/><path d="M90 0H68V${hz+6}L90 ${hz+30}Z" fill="#0f1418"/>`;
+    o += `<path d="M22 ${hz-34}h10v${34}h-10z M58 ${hz-44}h11v${44}h-11z" fill="#11181d"/>`;
+    o += `<g fill="#0a0d10"><circle cx="12" cy="${hz-26}" r="15"/><circle cx="80" cy="${hz-30}" r="16"/><circle cx="30" cy="${hz-14}" r="7"/><circle cx="62" cy="${hz-15}" r="7"/></g>`;
+    // rua em perspectiva
+    o += `<path d="M45 ${hz}L-10 160H100Z" fill="#14181c"/>`;
+    o += `<path d="M45 ${hz}L45 160" stroke="#2c3238" stroke-width=".8" stroke-dasharray="4 5"/>`;
+    o += `<path d="M45 ${hz}L8 160M45 ${hz}L82 160" stroke="#262c32" stroke-width=".6"/>`;
+  }
+  // postes
+  const posts = [[20,hz-18,6],[33,hz-8,3.5],[40,hz-3,2]];
+  posts.forEach((p,k)=>{
+    const on = s.light==="amber" || (s.light==="flicker" && k===2);
+    const dim = s.light==="flicker" && k===1;
+    o += `<line x1="${p[0]}" y1="${p[1]}" x2="${p[0]}" y2="${hz+ (k===0?40:k===1?18:8)}" stroke="#2a3036" stroke-width="${k===0?1:.6}"/>`;
+    if (on||dim) o += `<circle cx="${p[0]}" cy="${p[1]}" r="${p[2]*3}" fill="url(#${id}a)" opacity="${dim?.35:1}"/><circle cx="${p[0]}" cy="${p[1]}" r="${p[2]*.35}" fill="${C.amber}" opacity="${dim?.5:1}"/>`;
+    else o += `<circle cx="${p[0]}" cy="${p[1]}" r="${p[2]*.35}" fill="none" stroke="#3a424a" stroke-width=".4"/>`;
+  });
+  if (s.light==="amber") o += `<path d="M45 ${hz}L20 160H70Z" fill="${C.amber}" opacity=".07"/>`;
+  if (s.light==="moon"||s.light==="flicker") o += `<circle cx="70" cy="14" r="22" fill="url(#${id}t)"/><circle cx="70" cy="14" r="3.2" fill="#cfe3e3" opacity=".8"/>`;
+  if (s.truck) o += `<rect x="40" y="0" width="50" height="160" fill="url(#${id}h)" opacity=".55"/><circle cx="86" cy="${hz+22}" r="4" fill="${C.hot}"/><circle cx="86" cy="${hz+34}" r="4" fill="${C.hot}"/>`;
+  if (s.light==="headlight") o += `<rect width="90" height="160" fill="url(#${id}h)"/>`;
+  o += figure(s);
+  if (s.glasses) o += glasses(s.glasses);
+  return o+`</svg>`;
+}
+
+function figure(s){
+  const f = s.fig||{}; if (!f.pose || f.pose==="none") return "";
+  if (f.pose==="face"){
+    return `<g><ellipse cx="42" cy="78" rx="26" ry="33" fill="#c9b9a6"/><ellipse cx="52" cy="78" rx="18" ry="31" fill="${C.hot}" opacity=".85"/>
+      <path d="M17 62q25-22 50 0" fill="none" stroke="#b9bcbf" stroke-width="7"/>
+      <g fill="none" stroke="#000" stroke-width="2.2"><rect x="24" y="70" width="15" height="10" rx="2"/><rect x="44" y="70" width="15" height="10" rx="2"/><path d="M39 74h5"/></g>
+      <ellipse cx="42" cy="96" rx="5" ry="6" fill="#3a2a22"/><path d="M14 160q28-40 56 0Z" fill="${C.sweater}"/></g>`;
+  }
+  const h=f.h, x=f.x, y=f.feet, head=h*.09, sw=C.sweater;
+  const top=y-h, torsoTop=top+head*2.1, torsoH=h*.36, legTop=torsoTop+torsoH;
+  let g = `<g>`;
+  if (f.pose==="bent"){
+    g += `<path d="M${x-h*.22} ${top+h*.2}q${h*.22} -${h*.08} ${h*.44} ${h*.02}l${h*.04} ${h*.34}h-${h*.52}z" fill="${sw}"/>`;
+    g += `<rect x="${x-h*.17}" y="${top+h*.52}" width="${h*.13}" height="${h*.5}" fill="#0b0d10"/><rect x="${x+h*.05}" y="${top+h*.52}" width="${h*.13}" height="${h*.5}" fill="#0b0d10"/>`;
+    g += `<circle cx="${x-h*.06}" cy="${top+h*.1}" r="${head}" fill="#c9b9a6"/><path d="M${x-h*.06-head} ${top+h*.1-head*.3}a${head} ${head} 0 0 1 ${head*2} 0" fill="#b9bcbf"/>`;
+    g += `<rect x="${x-h*.06-head*.9}" y="${top+h*.1-head*.15}" width="${head*1.8}" height="${head*.4}" fill="#000"/>`;
+  } else {
+    const lean = f.pose==="run"||f.pose==="runside" ? h*.05 : 0;
+    g += `<rect x="${x-h*.13+lean}" y="${torsoTop}" width="${h*.26}" height="${torsoH}" rx="${h*.05}" fill="${sw}"/>`;
+    if (f.pose==="run"){
+      g += `<path d="M${x-h*.08} ${legTop}l-${h*.06} ${h*.5}" stroke="#0b0d10" stroke-width="${h*.1}" stroke-linecap="round"/><path d="M${x+h*.06} ${legTop}l${h*.1} ${h*.28}l-${h*.03} ${h*.2}" stroke="#0b0d10" stroke-width="${h*.1}" fill="none" stroke-linecap="round"/>`;
+      g += `<path d="M${x+h*.12} ${torsoTop+h*.04}l${h*.08} ${h*.14}" stroke="${sw}" stroke-width="${h*.07}" stroke-linecap="round"/>`;
+    } else if (f.pose==="runside"){
+      g += `<path d="M${x} ${legTop}l-${h*.18} ${h*.46}" stroke="#0b0d10" stroke-width="${h*.1}" stroke-linecap="round"/><path d="M${x+h*.04} ${legTop}l${h*.2} ${h*.42}" stroke="#0b0d10" stroke-width="${h*.1}" stroke-linecap="round"/>`;
+    } else {
+      g += `<path d="M${x-h*.06} ${legTop}v${h*.5}M${x+h*.06} ${legTop}v${h*.5}" stroke="#0b0d10" stroke-width="${h*.1}" stroke-linecap="round"/>`;
+    }
+    const hx = x+lean - (f.pose==="turn"||f.pose==="run" ? head*.5 : 0);
+    g += `<circle cx="${hx}" cy="${top+head}" r="${head}" fill="#c9b9a6"/><path d="M${hx-head} ${top+head*.75}a${head} ${head} 0 0 1 ${head*2} 0" fill="#b9bcbf"/>`;
+    if (h>40) g += `<rect x="${hx-head*.95}" y="${top+head*.85}" width="${head*1.9}" height="${head*.42}" fill="#000"/>`;
+  }
+  return g+`</g>`;
+}
+
+function glasses(kind){
+  const big = kind==="close", s = big?2.6:1, cx = big?45:30, cy = big?118:132;
+  const w=9*s, h=6*s;
+  let g = `<g transform="rotate(${big?-8:-18} ${cx} ${cy})">`;
+  g += `<ellipse cx="${cx}" cy="${cy+h*.9}" rx="${w*1.3}" ry="${h*.45}" fill="${C.teal}" opacity=".18"/>`;
+  g += `<g fill="#05070a" stroke="#000" stroke-width="${.6*s}"><rect x="${cx-w-1.5*s}" y="${cy-h/2}" width="${w}" height="${h}" rx="${1.5*s}" fill="#1d2a2e" stroke-width="${1.6*s}"/><rect x="${cx+1.5*s}" y="${cy-h/2}" width="${w}" height="${h}" rx="${1.5*s}" fill="#1d2a2e" stroke-width="${1.6*s}"/></g>`;
+  g += `<path d="M${cx-1.5*s} ${cy-h*.15}h${3*s}" stroke="#000" stroke-width="${1.4*s}"/>`;
+  g += `<path d="M${cx-w-1.2*s} ${cy-h*.3}l${w*.35} ${h*.25}" stroke="#cfe3e3" stroke-width="${.5*s}" opacity=".7"/>`;
+  if (!big) g += `<path d="M${cx+w+6} ${cy+4}h14" stroke="#46a9aa" stroke-width=".6" stroke-dasharray="2 2" opacity=".7"/>`;
+  return g+`</g>`;
+}
+
+const grid = document.getElementById("grid"), bar = document.getElementById("bar");
+let total = 0;
+shots.forEach((s,i)=>{
+  total += s.dur;
+  const seg = document.createElement("div");
+  seg.className = "seg "+s.light; seg.style.flex = s.dur; seg.textContent = s.n; seg.title = `Plano ${s.n} · ${s.dur} s`;
+  bar.appendChild(seg);
+  const card = document.createElement("article");
+  card.className = "card";
+  card.innerHTML = `<div class="frame">${svgFor(s,i)}</div>
+    <div class="info">
+      <div class="top"><span class="num">Plano ${String(s.n).padStart(2,"0")}</span><span class="chip ${s.status[0]}">${s.status[1]}</span></div>
+      <p class="action">${s.action}</p>
+      <dl><dt>Lente</dt><dd>${s.lens}</dd><dt>Câmera</dt><dd>${s.camera}</dd><dt>Luz</dt><dd>${s.luz}</dd><dt>Som</dt><dd>${s.som}</dd><dt>Duração</dt><dd>${s.dur} s</dd></dl>
+      <div class="motion"><b>Kling 3.0:</b> ${s.motion}</div>
+    </div>`;
+  grid.appendChild(card);
+});
+document.getElementById("total").textContent = total+" s";
+</script>

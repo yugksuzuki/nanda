@@ -1,0 +1,5 @@
+# Local secrets written by `elevenlabs onboard`
+/.env
+
+# Pacotes grandes (GitHub recusa arquivos > 100 MB)
+*.zip
