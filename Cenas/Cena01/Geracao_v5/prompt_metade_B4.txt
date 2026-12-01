@@ -1,0 +1,28 @@
+One continuous handheld shot, no cuts, no jump cuts, vertical 9:16, photorealistic 35mm night cinematography, psychological horror chase. The first frame is the start image, the exact last frame of the previous part: continue seamlessly from it, same man, same pose, same place, same light, same rain. The reference video is a gray 3D blocking previz: copy ONLY its camera path, framing changes, timing, the man's blocking and the truck's path; never copy its gray untextured look. The reference photos fix his face and his black thick-framed glasses.
+
+Same man (about 70, short gray hair, gray stubble beard, black thick-framed glasses, white turtleneck, black trousers).
+
+SETTING (whole scene): Avenida Paulista in Sao Paulo, late night, light fine rain and thin low mist. He is in the CENTRAL MEDIAN CORRIDOR of the avenue: the raised median between the two carriageways, with its red-painted bicycle lane, low concrete curbs, small trees and planters, double-headed street lamp posts standing along the median. On both sides, the wide empty carriageways of wet asphalt, and beyond them dark office towers and residential high-rises with only a few scattered lit windows. Distant traffic lights blinking amber at the intersections. Completely deserted: no cars, no people.
+
+REALISM, NOT CGI: shot like a real low-budget night film on 35mm, handheld, imperfect. Real wet asphalt with patches, cracks, oil stains, puddles, fallen leaves, faded and worn lane paint, dirty curbs, a crumpled paper cup, rain-streaked lamp glass, uneven lamp brightness, some lamps slightly warmer or dimmer than others, not perfectly symmetrical. Mixed practical light only: cold white LED street lamps, warm sodium spill from side streets, faint office windows. Heavy fine film grain, slight softness, halation around the lamps, natural lens flares only from real lights, deep dirty blacks, nothing glossy or plastic. No towers, no antennas, no lattice structures, no landmarks in the skyline.
+
+ACTING: believable, restrained, real fear of an exhausted old man; never theatrical, no cartoonish expressions, no bulging eyes, no exaggerated open-mouth mugging. Fear shows in the breathing, the trembling, the darting eyes, the tension in the jaw.
+
+CAMERA: stay close to him most of the time (face, shoulders, hands), like the opening; wide full-body shots only briefly.
+
+MOVEMENT: completely natural, human and fluid, never robotic. His run is the real run of an exhausted 70-year-old man at his limit: short heavy strides, slightly uneven, arms bent about ninety degrees close to the body swinging loosely, relaxed hands, chest heaving, head bobbing with each step. His neck and head turn smoothly together with his shoulders, with natural weight and a slight lag, no snapping.
+
+0-7s: still bent over on the median with his hands on his knees, panting, rain dripping from his face. He lifts his eyes up the corridor. The camera lowers and moves close beside him, looking along the median: the street lamps die one by one from the farthest to the nearest, each one flickers, buzzes and goes dark with a small spark, darkness advancing toward him, until only the faint glow of the distant city through the mist remains.
+
+7-8.5s: he flinches upright, glances back over his shoulder, and breaks into a run. The camera swings back to him.
+
+8.5-16.5s: he runs desperately along the dark median corridor as if someone were chasing him. He does not look to the sides. The camera runs close in front of him with step bounce, slides to his side at shoulder height, then falls just behind his shoulder: ahead, the median ends at an intersection and a white zebra crossing stretches across the carriageway.
+
+16.5-19.5s: without stopping and without looking, he leaves the median and runs straight out across the carriageway on the zebra crossing, still twisting his head back over his shoulder toward the dark corridor behind him, completely unaware of the road. The camera runs right beside him, close at shoulder height, with step bounce, so we see his face turned backward in fear. A white glow grows on the right side of the frame, he does not notice it.
+
+19.5-20s: a truck horn blasts for a split second as two headlights flood the frame from the right; his head only starts to turn toward the light, his eyes catching it, no time to react, real sudden shock on his face lit hard from the right, half in shadow.
+
+20-20.6s: the truck hits him mid-stride: a brutal, sudden, completely realistic impact, his body folds and is thrown out of frame to the left like a rag, his glasses flying off, the truck tears past right next to the camera with a blast of rain spray and wind, the camera is knocked and shaken hard. No slow motion, no stylization, like real dashcam-adjacent footage. The truck is a dirty unbranded white box truck with no license plate, no lettering, no stickers, no numbers.
+20.6-28s: the camera staggers down to the wet asphalt of the zebra crossing. His black glasses fall from above onto a worn white stripe, bounce, slide a few centimeters and stop. Rain ripples in a small puddle; far behind, the red taillights of the stopped truck blur in the mist. An extremely slow push-in on the glasses lying alone in the middle of the empty avenue. Nothing else moves.
+
+Keep his face, glasses and white turtleneck consistent the whole time. No other people, no cars other than the truck, no text, no signage, no logos, no license plates, no music.

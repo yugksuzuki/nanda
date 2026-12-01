@@ -3,3 +3,6 @@
 
 # Pacotes grandes (GitHub recusa arquivos > 100 MB)
 *.zip
+
+# Backups automáticos do Blender
+*.blend1
